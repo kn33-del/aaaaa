@@ -1,0 +1,145 @@
+-------------------------------------
+| Tool Version : Vivado v.2024.2
+| Date         : Mon May 18 02:58:07 2026
+| Host         : hft01
+| Design       : design_1
+| Device       : xcu55c-fsvh2892-2L-E-
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+
+***********************
+Running Pre-CRP Checker
+***********************
+Number of global clocks: 13
+	Number of BUFGCE: 4
+	Number of BUFGCE_HDIO: 0
+	Number of BUFG_CTRL: 0
+	Number of BUFGCE_DIV: 0
+	Number of BUFG_GT: 9
+	Number of BUFG_PS: 0
+	Number of BUFG_FABRIC: 0
+	Running suboptimal placement checker for 9 BUFG_GT clocks (and their loads)...
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+	Running suboptimal placement checker for 7 clocks (and their loads) which do not have the CLOCK_LOW_FANOUT property but have a fanout less than 2000...
+Pre-CRP Checker took 0 secs
+
+********************************
+Clock Net Route Info (CRP Input)
+********************************
+Clock 1: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/PHY_USERCLK
+	Clock source type: BUFG_GT
+	Clock source region: X7Y3
+	Clock regions with locked loads: X4Y3 
+	initial rect ((0, 0), (7, 5))
+
+Clock 2: cmac_port[0].cmac_subsystem_inst/cmac_wrapper_inst/cmac_inst/inst/cmac_gtwiz_userclk_tx_inst/CLK
+	Clock source type: BUFG_GT
+	Clock source region: X0Y6
+	Clock regions with locked loads: X0Y6 
+	initial rect ((0, 4), (4, 7))
+
+Clock 3: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/clk_div_inst/inst/clk_out1
+	Clock source type: BUFGCE
+	Clock source region: X4Y3
+	Clock regions with locked loads: X4Y2 X7Y2 X7Y6 X7Y10 
+	initial rect ((0, 0), (7, 10))
+
+Clock 4: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_CORECLK
+	Clock source type: BUFG_GT
+	Clock source region: X7Y3
+	Clock regions with locked loads: X7Y3 
+	initial rect ((6, 3), (7, 3))
+
+Clock 5: system_config_inst/cms_clk
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	initial rect ((4, 2), (7, 5))
+
+Clock 6: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_PCLK2_GT
+	Clock source type: BUFG_GT
+	Clock source region: X7Y3
+	Clock regions with locked loads: X7Y0 X7Y1 X7Y2 X7Y3 
+	initial rect ((6, 0), (7, 3))
+
+Clock 7: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/bufg_gt_sysclk_n_0
+	Clock source type: BUFG_GT
+	Clock source region: X7Y1
+	Clock regions with locked loads: X7Y0 X7Y1 X7Y2 X7Y3 
+	initial rect ((5, 0), (7, 3))
+
+Clock 8: cmac_port[0].cmac_subsystem_inst/cmac_wrapper_inst/cmac_inst/inst/cmac_gtwiz_userclk_rx_inst/gt_rxusrclk2
+	Clock source type: BUFG_GT
+	Clock source region: X0Y6
+	Clock regions with locked loads: X0Y6 
+	initial rect ((0, 6), (1, 6))
+
+Clock 9: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/gt_wizard.gtwizard_top_i/qdma_no_sriov_pcie4c_ip_gt_i/inst/gen_gtwizard_gtye4_top.qdma_no_sriov_pcie4c_ip_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_cpll_cal_gtye4.gen_cpll_cal_inst[15].gen_inst_cpll_cal.gtwizard_ultrascale_v1_7_19_gtye4_cpll_cal_inst/gtwizard_ultrascale_v1_7_19_gtye4_cpll_cal_tx_i/txoutclkmon
+	Clock source type: BUFG_GT
+	Clock source region: X7Y3
+	initial rect ((6, 3), (7, 3))
+
+Clock 10: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_INTCLK
+	Clock source type: BUFG_GT
+	Clock source region: X7Y3
+	initial rect ((6, 3), (7, 3))
+
+Clock 11: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/clk_div_inst/inst/clkfbout_buf_qdma_subsystem_clk_div
+	Clock source type: BUFGCE
+	Clock source region: X4Y3
+	Clock regions with locked loads: X4Y3 
+	initial rect ((4, 3), (4, 3))
+
+Clock 12: qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/PHY_MCAPCLK
+	Clock source type: BUFG_GT
+	Clock source region: X7Y3
+	Clock regions with locked loads: X7Y3 
+	initial rect ((7, 3), (7, 3))
+
+Clock 13: system_config_inst/clk_wiz_cms_inst/inst/clkfbout_buf_clk_wiz_50Mhz
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	Clock regions with locked loads: X4Y2 
+	initial rect ((4, 2), (4, 2))
+
+
+
+*****************
+User Constraints:
+*****************
+The following 2 clock nets belong to CLOCK_DELAY_GROUP qdma_if[0].qdma_subsystem_inst_qdma_wrapper_inst_qdma_inst_inst_pcie4c_ip_i_inst_qdma_no_sriov_pcie4c_ip_group_i0:
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/PHY_USERCLK
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_CORECLK
+
+
+
+*************************
+DFX Flow Clock Type Info:
+*************************
+The following 10 are static clocks:
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/PHY_USERCLK
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_CORECLK
+	system_config_inst/cms_clk
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_PCLK2_GT
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/bufg_gt_sysclk_n_0
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/gt_wizard.gtwizard_top_i/qdma_no_sriov_pcie4c_ip_gt_i/inst/gen_gtwizard_gtye4_top.qdma_no_sriov_pcie4c_ip_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_cpll_cal_gtye4.gen_cpll_cal_inst[15].gen_inst_cpll_cal.gtwizard_ultrascale_v1_7_19_gtye4_cpll_cal_inst/gtwizard_ultrascale_v1_7_19_gtye4_cpll_cal_tx_i/txoutclkmon
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/CLK_INTCLK
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/clk_div_inst/inst/clkfbout_buf_qdma_subsystem_clk_div
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/qdma_inst/inst/pcie4c_ip_i/inst/qdma_no_sriov_pcie4c_ip_gt_top_i/diablo_gt.diablo_gt_phy_wrapper/phy_clk_i/PHY_MCAPCLK
+	system_config_inst/clk_wiz_cms_inst/inst/clkfbout_buf_clk_wiz_50Mhz
+The following 1 are static driver boundary clocks:
+	qdma_if[0].qdma_subsystem_inst/qdma_wrapper_inst/clk_div_inst/inst/clk_out1
+The following 1 are RM driver boundary clocks:
+	cmac_port[0].cmac_subsystem_inst/cmac_wrapper_inst/cmac_inst/inst/cmac_gtwiz_userclk_tx_inst/CLK
+The following 1 are RM internal clocks:
+	cmac_port[0].cmac_subsystem_inst/cmac_wrapper_inst/cmac_inst/inst/cmac_gtwiz_userclk_rx_inst/gt_rxusrclk2
+
+

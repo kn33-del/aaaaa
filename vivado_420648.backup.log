@@ -1,0 +1,51 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon May 18 02:31:35 2026
+# Process ID         : 420648
+# Current directory  : /home/kn33
+# Command line       : vivado -mode batch -notrace -source /tmp/test_bitstream_lic.tcl
+# Log file           : /home/kn33/vivado.log
+# Journal file       : /home/kn33/vivado.jou
+# Running On         : hft01
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2643 v3 @ 3.40GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67405 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 75995 MB
+# Available Virtual  : 72046 MB
+#-----------------------------------------------------------
+source /tmp/test_bitstream_lic.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [Device 21-403] Loading part xcu55c-fsvh2892-2L-e
+create_ip: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2927.848 ; gain = 1500.055 ; free physical = 44294 ; free virtual = 66930
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'test_cmac'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'test_cmac'...
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'test_cmac'...
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+WARNING: [IP_Flow 19-650] IP license key 'cmac_an_lt@2020.05' is enabled with a Design_Linking license.
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'test_cmac'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'test_cmac'...
+generate_target: Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2927.848 ; gain = 0.000 ; free physical = 44274 ; free virtual = 66921
+========================================
+RESULT: 
+========================================
+INFO: [Common 17-206] Exiting Vivado at Mon May 18 02:32:24 2026...
